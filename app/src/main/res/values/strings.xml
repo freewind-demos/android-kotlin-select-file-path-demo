@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">android-kotlin-select-file-path-demo</string>
+    <string name="title_demo">android-kotlin-select-file-path-demo</string>
+    <string name="desc_demo">点 Selector 选文件。Android 新版通常拿不到原始物理路径，所以这里显示 app cache 内可访问绝对路径，同时保留原始 Uri。</string>
+    <string name="action_selector">Selector</string>
+    <string name="label_status">Status</string>
+    <string name="label_file_name">File name</string>
+    <string name="label_absolute_path">Absolute path</string>
+    <string name="label_original_uri">Original Uri</string>
+</resources>
